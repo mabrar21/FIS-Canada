@@ -1,0 +1,154 @@
+/*!
+ * Start Bootstrap - Small Business (http://startbootstrap.com/)
+ * Copyright 2013-2016 Start Bootstrap
+ * Licensed under MIT (https://github.com/BlackrockDigital/startbootstrap/blob/gh-pages/LICENSE)
+ */
+
+
+
+
+ header{
+
+    background-color: white;
+ }
+ #head{
+    line-height: 15px;
+    padding-left: 15%;
+   color: #FF9900;
+font-family: Times New Roman;
+text-align: left;
+    
+ }
+ #head #a{
+    padding-right: 80px;
+  
+ }
+ #head h1,h2,h3,h4{
+    color: #FF9900;
+ }
+ #a{
+   /* background-color: #152636;
+    padding-top: 50px;*/
+   padding-bottom: 10px;
+   /* box-shadow: 0px 0px 15px #888888;
+    border-radius: 25px;*/
+    
+ }
+ #b li{
+    padding-left: 0%;
+    font-size: 17px;
+ }
+ #b li a{
+    color: white;
+ }
+ #b li a:hover{
+    color: black;
+ }
+
+body {
+    text-align: justify;
+    color: #FFFFFF;
+    font-size: 20px;
+    font-family: calibri;
+    
+    background-color: #61615D;
+     /* Required padding for .navbar-fixed-top. Change if height of navigation changes. */
+}
+body b{
+   
+   color: #FF9900;
+     /* Required padding for .navbar-fixed-top. Change if height of navigation changes. */
+}
+body p{
+   
+  padding-bottom: 5px;
+     /* Required padding for .navbar-fixed-top. Change if height of navigation changes. */
+}
+.jumbotron {
+
+    color: #FF9900;
+}
+
+.navbar{
+
+
+    background-color: #F88B32;
+    
+    font-size: 20px;
+}
+.nav li a{
+    color: white;
+}
+.navbar li a{
+    color: white;
+    font-weight: bold;
+}
+/*.navbar-fixed-top .nav {
+    padding: 15px 0;
+}*/
+
+/*.navbar-fixed-top .navbar-brand {
+    padding: 0 15px;
+}*/
+
+footer {
+    background-color: #F88B32;
+    
+ margin-left: 100px;
+    
+}
+
+.nav1 a{
+    
+   color: white;
+    text-decoration: none;
+    font-size: 25px;
+     
+}
+.nav1 ul{
+    list-style: none;
+}
+#form1{
+    width:70%;
+}
+@media screen and (min-width: 1300px) {
+     #head{
+    line-height: 20px;
+ }
+}
+@media screen and (min-width: 780px) {
+     #head{
+    padding-right: 0px;
+    font-size: 20px;
+ }
+    .nav1 p{
+        margin-left: 0px;
+        
+    }
+    .nav1 a{
+         margin-left: 0px;
+    }
+  
+   
+}
+
+ @media only screen and (max-width: 600px){
+    body {
+        font-size: 16px;
+    }
+    #form1{
+        padding-left: 10%;
+    width:80%;
+}
+   #head{
+    line-height: 20px;
+    font-size: 25px;
+   color: #FF9900;
+font-family: Times New Roman;
+text-align: left;
+    
+ }
+}
+
+
+
